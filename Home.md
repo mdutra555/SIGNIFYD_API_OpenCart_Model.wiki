@@ -1,4 +1,4 @@
-Welcome to the SIGNIFYD_API_OpenCart_Model wiki!
+Welcome to the SIGNIFYD API OpenCart Model wiki!
 
 Here is a screenshot of my custom OpenCart Admin Order Edit form displaying case information retrieved from SIGNIFYD API call. 
 
